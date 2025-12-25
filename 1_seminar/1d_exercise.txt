@@ -1,0 +1,19 @@
+ОС: Windows
+Компилятор: MinGW-w64 (g++)
+Оболочка: MSYS2 UCRT64
+
+Команды для пункта d:
+Компиляция программы
+g++ test.cpp -I. -L. -lmiptlib -o test_dynamic.exe
+
+Проверка зависимостей
+objdump -p test_dynamic.exe | grep "DLL Name"
+
+Запуск программы
+./test_dynamic.exe
+
+Результат запуска:
+7
+32
+78.5398
+3

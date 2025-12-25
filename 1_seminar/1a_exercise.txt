@@ -1,0 +1,9 @@
+ОС: Windows
+Компилятор: MinGW-w64 (g++)
+Оболочка: UCRT64 (MSYS2)
+
+Команды для создания статической библиотеки:
+g++ -c algebra.cpp -o algebra.o
+g++ -c geometry.cpp -o geometry.o
+g++ -c statistics.cpp -o statistics.o
+ar rcs libmiptlib.a algebra.o geometry.o statistics.o

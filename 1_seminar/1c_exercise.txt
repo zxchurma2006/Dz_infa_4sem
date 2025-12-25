@@ -1,0 +1,9 @@
+ОС: Windows
+Компилятор: MinGW (g++)
+Оболочка: MSYS2 UCRT64
+
+Команды для компиляции программы с динамической библиотекой:
+g++ -shared -o libmiptlib.dll algebra.cpp geometry.cpp statistics.cpp
+
+Результат:
+Создался файл libmiptlib.so
